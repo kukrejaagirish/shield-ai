@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="880" viewBox="0 0 960 880">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="880" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">S.H.I.E.L.D. AI — MCP Security Server (JSON-RPC 2.0 stdio)</text>
+  <text x="20" y="56" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" xml:space="preserve">$ shield mcp &lt; rpc_requests.jsonl</text>
+  <text x="20" y="76" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="96" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">// Response #1 (id=1)</text>
+  <text x="20" y="116" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">{</text>
+  <text x="20" y="136" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;jsonrpc&quot;: &quot;2.0&quot;,</text>
+  <text x="20" y="156" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;id&quot;: 1,</text>
+  <text x="20" y="176" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;result&quot;: {</text>
+  <text x="20" y="196" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    &quot;protocolVersion&quot;: &quot;2024-11-05&quot;,</text>
+  <text x="20" y="216" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    &quot;capabilities&quot;: {</text>
+  <text x="20" y="236" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      &quot;tools&quot;: {</text>
+  <text x="20" y="256" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">        &quot;listChanged&quot;: false</text>
+  <text x="20" y="276" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      }</text>
+  <text x="20" y="296" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    },</text>
+  <text x="20" y="316" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    &quot;serverInfo&quot;: {</text>
+  <text x="20" y="336" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      &quot;name&quot;: &quot;shield-ai-mcp&quot;,</text>
+  <text x="20" y="356" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">// Response #2 (id=2)</text>
+  <text x="20" y="376" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">{</text>
+  <text x="20" y="396" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;jsonrpc&quot;: &quot;2.0&quot;,</text>
+  <text x="20" y="416" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;id&quot;: 2,</text>
+  <text x="20" y="436" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;result&quot;: {</text>
+  <text x="20" y="456" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    &quot;tools&quot;: [</text>
+  <text x="20" y="476" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      {</text>
+  <text x="20" y="496" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">        &quot;name&quot;: &quot;shield_audit_secrets_and_iac&quot;,</text>
+  <text x="20" y="516" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">        &quot;description&quot;: &quot;Scan source code and IaC manifests for hardcoded secrets, command injection, eval/exec, </text>
+  <text x="20" y="536" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">        &quot;inputSchema&quot;: {</text>
+  <text x="20" y="556" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">          &quot;type&quot;: &quot;object&quot;,</text>
+  <text x="20" y="576" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">          &quot;properties&quot;: {</text>
+  <text x="20" y="596" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">            &quot;target_path&quot;: {</text>
+  <text x="20" y="616" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">// Response #3 (id=3)</text>
+  <text x="20" y="636" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">{</text>
+  <text x="20" y="656" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;tool&quot;: &quot;shield_audit_iam_least_privilege&quot;,</text>
+  <text x="20" y="676" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;target_path&quot;: &quot;samples/vulnerable_mission&quot;,</text>
+  <text x="20" y="696" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;finding_count&quot;: 3,</text>
+  <text x="20" y="716" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  &quot;findings&quot;: [</text>
+  <text x="20" y="736" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  ... [truncated for terminal preview] ...</text>
+  <text x="20" y="756" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    },</text>
+  <text x="20" y="776" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">    {</text>
+  <text x="20" y="796" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      &quot;rule_id&quot;: &quot;SHIELD-IAM-002&quot;,</text>
+  <text x="20" y="816" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      &quot;title&quot;: &quot;Privileged Role/Action Without MFA Condition&quot;,</text>
+  <text x="20" y="836" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      &quot;severity&quot;: &quot;HIGH&quot;,</text>
+</svg>

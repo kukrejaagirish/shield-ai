@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">S.H.I.E.L.D. AI — Unit Tests (6/6) &amp; Hardened Mission PASS</text>
+  <text x="20" y="56" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" xml:space="preserve">$ python3 -m unittest discover -s tests -v &amp;&amp; shield ask &quot;Run full mission briefing on samples/hardened_mission&quot;</text>
+  <text x="20" y="76" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="96" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_audit_iam_least_privilege_detects_wildcard_and_missing_mfa (test_shield.TestShieldAI.test_audit_iam_least_p</text>
+  <text x="20" y="116" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_audit_secrets_and_iac_detects_vulnerable_patterns (test_shield.TestShieldAI.test_audit_secrets_and_iac_dete</text>
+  <text x="20" y="136" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_copilot_blocks_vulnerable_and_passes_hardened (test_shield.TestShieldAI.test_copilot_blocks_vulnerable_and_</text>
+  <text x="20" y="156" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_intent_router_routes_soc_and_full_mission (test_shield.TestShieldAI.test_intent_router_routes_soc_and_full_</text>
+  <text x="20" y="176" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_mcp_server_jsonrpc_initialize_list_and_call (test_shield.TestShieldAI.test_mcp_server_jsonrpc_initialize_li</text>
+  <text x="20" y="196" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">test_triage_soc_alerts_maps_mitre_techniques (test_shield.TestShieldAI.test_triage_soc_alerts_maps_mitre_techniq</text>
+  <text x="20" y="216" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="236" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">----------------------------------------------------------------------</text>
+  <text x="20" y="256" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">Ran 6 tests in 0.003s</text>
+  <text x="20" y="276" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="296" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">OK</text>
+  <text x="20" y="316" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="336" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" xml:space="preserve">$ shield ask &quot;Run full mission briefing on samples/hardened_mission&quot;</text>
+  <text x="20" y="356" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="376" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+  <text x="20" y="396" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  S.H.I.E.L.D. AI v1.0.0 — Autonomous Cyber Defense Copilot</text>
+  <text x="20" y="416" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Strategic Hazard Intelligence &amp; Execution Layer for Defense</text>
+  <text x="20" y="436" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+  <text x="20" y="456" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Query      : Run full mission briefing on samples/hardened_mission</text>
+  <text x="20" y="476" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Intent     : full_mission_audit (confidence 0.98)</text>
+  <text x="20" y="496" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Tools      : shield_audit_secrets_and_iac, shield_audit_iam_least_privilege, shield_triage_soc_alerts</text>
+  <text x="20" y="516" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  Posture    : 100/100 (Grade A+) | Gate: PASS</text>
+  <text x="20" y="536" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Duration   : 0.67 ms</text>
+  <text x="20" y="556" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">------------------------------------------------------------------------</text>
+  <text x="20" y="576" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Briefing   : All clear across samples/hardened_mission. Zero security findings detected; defense posture is 10</text>
+  <text x="20" y="596" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+</svg>

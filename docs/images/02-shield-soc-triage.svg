@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="740" viewBox="0 0 960 740">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090c10"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="740" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">S.H.I.E.L.D. AI — MITRE ATT&amp;CK SOC Alert Triage</text>
+  <text x="20" y="56" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" xml:space="preserve">$ shield ask &quot;Triage SOC alerts in samples/vulnerable_mission&quot;</text>
+  <text x="20" y="76" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve"></text>
+  <text x="20" y="96" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+  <text x="20" y="116" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  S.H.I.E.L.D. AI v1.0.0 — Autonomous Cyber Defense Copilot</text>
+  <text x="20" y="136" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Strategic Hazard Intelligence &amp; Execution Layer for Defense</text>
+  <text x="20" y="156" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+  <text x="20" y="176" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Query      : Triage SOC alerts in samples/vulnerable_mission</text>
+  <text x="20" y="196" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Intent     : soc_alert_triage (confidence 0.96)</text>
+  <text x="20" y="216" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Tools      : shield_triage_soc_alerts</text>
+  <text x="20" y="236" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  Posture    : 48/100 (Grade D) | Gate: BLOCKED</text>
+  <text x="20" y="256" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  Duration   : 0.49 ms</text>
+  <text x="20" y="276" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">------------------------------------------------------------------------</text>
+  <text x="20" y="296" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  Briefing   : Detected 3 findings (2 CRITICAL, 1 HIGH, 0 MEDIUM) on &#x27;samples/vulnerable_mission&#x27;. Posture 48/10</text>
+  <text x="20" y="316" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">------------------------------------------------------------------------</text>
+  <text x="20" y="336" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  FINDINGS (3):</text>
+  <text x="20" y="356" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  [1] [CRITICAL] SHIELD-SOC-T1078 — Impossible Travel / Valid Account Abuse (T1078)</text>
+  <text x="20" y="376" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Target   : samples/vulnerable_mission/soc_alerts.json [edge-gw-01]</text>
+  <text x="20" y="396" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Evidence : user=svc-deploy, src_ip=185.220.101.44, summary=Impossible travel login from Tor exit node with</text>
+  <text x="20" y="416" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Fix      : Revoke active OAuth/JWT sessions and force password reset. (MITRE ATT&amp;CK T1078 / NIST SP 800-61</text>
+  <text x="20" y="436" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  [2] [CRITICAL] SHIELD-SOC-T1059.001 — Encoded PowerShell Execution (T1059.001)</text>
+  <text x="20" y="456" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Target   : samples/vulnerable_mission/soc_alerts.json [fin-ws-14]</text>
+  <text x="20" y="476" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Evidence : user=a.sharma, src_ip=10.24.18.92, summary=Base64-encoded PowerShell payload spawned from winwo</text>
+  <text x="20" y="496" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Fix      : Isolate endpoint via EDR, capture volatile memory, kill parent PID. (MITRE ATT&amp;CK T1059.001 / N</text>
+  <text x="20" y="516" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  [3] [HIGH] SHIELD-SOC-T1110 — Credential Brute Force Burst (T1110)</text>
+  <text x="20" y="536" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Target   : samples/vulnerable_mission/soc_alerts.json [idp-sso-02]</text>
+  <text x="20" y="556" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Evidence : user=admin-backup, src_ip=91.132.147.18, summary=148 failed MFA/password attempts in 90 seconds</text>
+  <text x="20" y="576" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">      Fix      : Lock account, enforce FIDO2 MFA, block source IP at WAF. (MITRE ATT&amp;CK T1110 / NIST SP 800-61)</text>
+  <text x="20" y="596" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">------------------------------------------------------------------------</text>
+  <text x="20" y="616" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  CONTAINMENT PLAYBOOK:</text>
+  <text x="20" y="636" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  1. [CRITICAL] edge-gw-01 (svc-deploy): Revoke active OAuth/JWT sessions and force password reset.</text>
+  <text x="20" y="656" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">  2. [CRITICAL] fin-ws-14 (a.sharma): Isolate endpoint via EDR, capture volatile memory, kill parent PID.</text>
+  <text x="20" y="676" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400" xml:space="preserve">  3. [HIGH] idp-sso-02 (admin-backup): Lock account, enforce FIDO2 MFA, block source IP at WAF.</text>
+  <text x="20" y="696" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" xml:space="preserve">========================================================================</text>
+</svg>
