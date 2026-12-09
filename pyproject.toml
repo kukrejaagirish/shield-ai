@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shield-ai"
+version = "1.0.0"
+description = "S.H.I.E.L.D. AI — Autonomous Cyber Defense Copilot & MCP Security Server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Mr. Girish Ramesh Kukreja", email = "kukrejaagirish@gmail.com"}
+]
+dependencies = []
+
+[project.scripts]
+shield = "shield_ai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shield_ai*"]

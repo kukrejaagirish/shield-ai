@@ -1,0 +1,28 @@
+{
+  "alerts": [
+    {
+      "id": "SOC-901",
+      "mitre_technique": "T1078",
+      "host": "edge-gw-01",
+      "user": "svc-deploy",
+      "source_ip": "185.220.101.44",
+      "summary": "Impossible travel login from Tor exit node within 4 minutes"
+    },
+    {
+      "id": "SOC-902",
+      "mitre_technique": "T1059.001",
+      "host": "fin-ws-14",
+      "user": "a.sharma",
+      "source_ip": "10.24.18.92",
+      "summary": "Base64-encoded PowerShell payload spawned from winword.exe"
+    },
+    {
+      "id": "SOC-903",
+      "mitre_technique": "T1110",
+      "host": "idp-sso-02",
+      "user": "admin-backup",
+      "source_ip": "91.132.147.18",
+      "summary": "148 failed MFA/password attempts in 90 seconds"
+    }
+  ]
+}
