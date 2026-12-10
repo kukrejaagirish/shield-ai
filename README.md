@@ -7,6 +7,8 @@
 [![MCP JSON-RPC 2.0](https://img.shields.io/badge/MCP-JSON--RPC%202.0-brightgreen.svg)](#mcp-security-server)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-success.svg)](pyproject.toml)
 
+[![S.H.I.E.L.D. AI MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/kukrejaagirish/shield-ai/badges/card.svg)](https://glama.ai/mcp/servers/kukrejaagirish/shield-ai)
+
 ---
 
 ## Table of Contents
@@ -61,7 +63,7 @@ Every mission produces a **0–100 Security Posture Score**, **Letter Grade (A+ 
 ![MITRE ATT&CK SOC Alert Triage](docs/images/02-shield-soc-triage.svg)
 
 ### 3. JSON-RPC 2.0 Stdio MCP Security Server
-![JSON-RPC 2.0 Stdio MCP Security Server](docs/images/03-shield-mcp-server.svg)
+![JSON-RPC 2.0 Stdio MCP Server](docs/images/03-shield-mcp-server.svg)
 
 ### 4. Unit Test Suite (6/6 Passing) & Hardened Mission Verification
 ![Unit Tests and Hardened Mission Pass](docs/images/04-shield-tests-hardened.svg)
@@ -132,7 +134,7 @@ Example `claude_desktop_config.json` / `.cursor/mcp.json`:
 | `SHIELD-IAC-001` | Unrestricted Public Ingress (`0.0.0.0/0`) | HIGH | CIS-AWS-5.2 / NIST SC-7 |
 | `SHIELD-IAM-001` | Wildcard Admin Policy (`*:*` on `*`) | CRITICAL | CIS-IAM-1.16 / NIST AC-6 |
 | `SHIELD-IAM-002` | Privileged Role/Action Without MFA Condition | HIGH | NIST SP 800-207 / RBI CSF |
-| `SHIELD-SOC-*` | MITRE ATT&CK Alert Triage (`T1110`, `T1078`, `T1059.001`, `T1071`) | HIGH / CRITICAL | MITRE ATT&CK / NIST SP 800-61 |
+| `SHIELD-SOC-*` | MITRE ATT&CK Alert Triage (`T1110`, `T1078`, `T1059.001`, `T1071`) | HIGH | CRITICAL | MITRE ATT&CK / NIST SP 800-61 |
 
 ---
 
